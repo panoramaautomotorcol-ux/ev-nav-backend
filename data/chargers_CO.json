@@ -7540,13 +7540,13 @@
     "status": "Operational",
     "is_operational": true,
     "last_updated": "2026-05-26T15:29:24Z",
-    "power_kw": 50.0,
+    "power_kw": 7.0,
     "connectors": [
       {
-        "type": "CCS2",
-        "level": 3,
-        "power_kw": 50.0,
-        "current": "DC",
+        "type": "TIPO 2",
+        "level": 1,
+        "power_kw": 7.0,
+        "current": "AC",
         "quantity": 1
       }
     ],
@@ -7562,14 +7562,14 @@
     "status": "Operational",
     "is_operational": true,
     "last_updated": "2026-05-26T14:59:09Z",
-    "power_kw": 50.0,
+    "power_kw": 7.0,
     "connectors": [
       {
-        "type": "CCS2",
-        "level": 3,
-        "power_kw": 50.0,
-        "current": "DC",
-        "quantity": 2
+        "type": "TIPO 2",
+        "level": 1,
+        "power_kw": 7.0,
+        "current": "AC",
+        "quantity": 1
       }
     ],
     "provider": "WATTGO EV"
@@ -7584,14 +7584,14 @@
     "status": "Operational",
     "is_operational": true,
     "last_updated": "2026-05-26T05:26:07Z",
-    "power_kw": 50.0,
+    "power_kw": 7.0,
     "connectors": [
       {
-        "type": "CCS2",
-        "level": 3,
-        "power_kw": 50.0,
-        "current": "DC",
-        "quantity": 2
+        "type": "TIPO 2",
+        "level": 1,
+        "power_kw": 7.0,
+        "current": "AC",
+        "quantity": 1
       }
     ],
     "provider": "WATTGO EV"
