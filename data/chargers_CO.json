@@ -463,49 +463,6 @@
     "provider": "ocm"
   },
   {
-    "id": "manual:038",
-    "name": "Terpel Voltex Molinos II",
-    "address": "Flandes",
-    "lat": 4.254653789410597,
-    "lon": -74.8473894541634,
-    "network": null,
-    "status": "Unknown",
-    "is_operational": true,
-    "last_updated": "2025-03-31T03:14:00Z",
-
-    "min_price_kwh_cop": 1700,
-    "max_price_kwh_cop": 1700,
-    
-    "power_kw": 40,
-    "connectors": [
-      {
-        "type": "GBT",
-        "level": 3,
-        "power_kw": 30,
-        "current": "DC",
-        "quantity": 1,
-        "price_kwh_cop": 1700
-      },
-      {
-        "type": "CCS2",
-        "level": 2,
-        "power_kw": 40,
-        "current": "DC",
-        "quantity": 1,
-        "price_kwh_cop": 1700
-      },
-      {
-        "type": "CCS1",
-        "level": 2,
-        "power_kw": 40,
-        "current": "DC",
-        "quantity": 1,
-        "price_kwh_cop": 1700
-      }
-    ],
-    "provider": "ocm"
-  },
-  {
     "id": "manual:039",
     "name": "Terpel voltex Unicentro Yopal",
     "address": "centro comercial unicentro, Yopal",
