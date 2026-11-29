@@ -7635,13 +7635,13 @@
     "status": "Operational",
     "is_operational": true,
     "last_updated": "2026-05-18T12:19:25Z",
-    "power_kw": 50.0,
+    "power_kw": 7.0,
     "connectors": [
       {
-        "type": "CCS2",
-        "level": 3,
-        "power_kw": 50.0,
-        "current": "DC",
+        "type": "TIPO 2",
+        "level": 1,
+        "power_kw": 7.0,
+        "current": "AC",
         "quantity": 2
       }
     ],
