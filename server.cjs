@@ -2236,7 +2236,7 @@ app.get('/places-fast', async (req, res) => {
     
     if (looksLikeAddress) {
       // Google Geocoding API — mejor para direcciones exactas
-      const response = await axios.get(
+      const response = await geoGet(
         'https://maps.googleapis.com/maps/api/geocode/json',
         {
           params: {
@@ -2556,7 +2556,7 @@ app.get('/places', async (req, res) => {
     
     if (ok(GOOGLE_MAPS_API_KEY) && looksLikeAddress) {
       try {
-        const r = await axios.get('https://maps.googleapis.com/maps/api/geocode/json', {
+        const r = await geoGet('https://maps.googleapis.com/maps/api/geocode/json', {
           params: {
             address: q + ', Colombia',
             key: GOOGLE_MAPS_API_KEY,
@@ -2674,7 +2674,7 @@ app.get('/places', async (req, res) => {
     }
     if (ok(GOOGLE_MAPS_API_KEY) && !looksLikeAddress && googleResults < 2 && localMuni === 0) {
       try {
-        const r = await axios.get('https://maps.googleapis.com/maps/api/geocode/json', {
+        const r = await geoGet('https://maps.googleapis.com/maps/api/geocode/json', {
           params: {
             address: q + ', Colombia',
             key: GOOGLE_MAPS_API_KEY,
@@ -2840,7 +2840,7 @@ app.get('/places', async (req, res) => {
           return;
         }
         try {
-          const r = await axios.get('https://maps.googleapis.com/maps/api/geocode/json', {
+          const r = await geoGet('https://maps.googleapis.com/maps/api/geocode/json', {
             params: { latlng: `${it.lat},${it.lon}`, key: GOOGLE_MAPS_API_KEY, language: 'es', result_type: 'street_address|route|locality' },
             timeout: 1500
           });
@@ -5783,3 +5783,15 @@ app.post('/api/charging-price-vote', (req, res) => {
     res.status(500).json({ error: error.message });
   }
 });
+
+// Geocoding: primero Colombia; si no hay resultados, reintenta sin pais (Ecuador, Peru, etc.)
+async function geoGet(url, config) {
+  const r = await axios.get(url, config);
+  const p = config && config.params;
+  if (!p || !p.components || ((r.data && r.data.results) || []).length > 0) return r;
+  const p2 = { ...p, address: String(p.address || '').replace(/, Colombia$/, '') };
+  delete p2.components;
+  delete p2.region;
+  console.log('[SEARCH] Sin resultados en Colombia, reintentando sin pais: ' + p2.address);
+  return axios.get(url, { ...config, params: p2 });
+}
