@@ -8554,5 +8554,32 @@
     ],
     "provider": "WATTGO EV",
     "country": "PE"
+  },
+  {
+    "id": "manual:219",
+    "name": "Mubon Peñalisa Mall",
+    "address": "Peñalisa Mall, Vía Girardot - Bogotá, Ricaurte, Cundinamarca",
+    "lat": 4.275165,
+    "lon": -74.757628,
+    "network": "Mubon",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-22T01:10:00Z",
+    "min_price_kwh_cop": 1990,
+    "max_price_kwh_cop": 1990,
+    "power_kw": 60,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 60,
+        "current": "DC",
+        "quantity": 4,
+        "price_kwh_cop": 1990
+      }
+    ],
+    "provider": "WATTGO EV",
+    "idle_fee_cop_min": 1500,
+    "idle_grace_min": 10
   }
 ]
