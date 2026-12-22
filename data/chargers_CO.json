@@ -8186,5 +8186,362 @@
       }
     ],
     "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:205",
+    "name": "CONNECT EV EDS Miramar Petromil",
+    "address": "EDS Miramar Petromil, Barranquilla",
+    "lat": 11.006382271239799,
+    "lon": -74.84257929826163,
+    "network": "CONNECT EV",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-17T17:47:39Z",
+    "min_price_kwh_cop": 1980,
+    "max_price_kwh_cop": 1980,
+    "power_kw": 60,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 60,
+        "current": "DC",
+        "quantity": 2,
+        "price_kwh_cop": 1980
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:206",
+    "name": "CONNECT EV Texaco Ciudad Mallorquín",
+    "address": "Texaco Ciudad Mallorquín, Barranquilla",
+    "lat": 11.023851649478948,
+    "lon": -74.83585614175328,
+    "network": "CONNECT EV",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-17T17:45:12Z",
+    "min_price_kwh_cop": 1980,
+    "max_price_kwh_cop": 1980,
+    "power_kw": 90,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 90,
+        "current": "DC",
+        "quantity": 4,
+        "price_kwh_cop": 1980
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:207",
+    "name": "CIEN EDS La Balsa Chiquinquirá",
+    "address": "EDS La Balsa, Chiquinquirá, Boyacá",
+    "lat": 5.627670168746229,
+    "lon": -73.7979669121382,
+    "network": "Cien",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-19T19:47:22Z",
+    "min_price_kwh_cop": 1400,
+    "max_price_kwh_cop": 1400,
+    "power_kw": 40,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 40,
+        "current": "DC",
+        "quantity": 2,
+        "price_kwh_cop": 1400
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:208",
+    "name": "CIEN Centro Comercial Bima",
+    "address": "Autopista Norte #232-35, Bogotá",
+    "lat": 4.807629439214177,
+    "lon": -74.03934090204022,
+    "network": "Cien",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-11T23:27:03Z",
+    "min_price_kwh_cop": 1807,
+    "max_price_kwh_cop": 1807,
+    "power_kw": 40,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 40,
+        "current": "DC",
+        "quantity": 2,
+        "price_kwh_cop": 1807
+      },
+      {
+        "type": "TIPO 2",
+        "level": 1,
+        "power_kw": 7,
+        "current": "AC",
+        "quantity": 3,
+        "price_kwh_cop": 1807
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:209",
+    "name": "Mubon Carulla Aguacatala",
+    "address": "Carulla, Avenida El Poblado, La Aguacatala, Medellín",
+    "lat": 6.1977161,
+    "lon": -75.5747367,
+    "network": "Mubon",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-07T10:34:51Z",
+    "min_price_kwh_cop": 1600,
+    "max_price_kwh_cop": 1600,
+    "power_kw": 7,
+    "connectors": [
+      {
+        "type": "TIPO 2",
+        "level": 1,
+        "power_kw": 7,
+        "current": "AC",
+        "quantity": 1,
+        "price_kwh_cop": 1600
+      },
+      {
+        "type": "TIPO 1",
+        "level": 1,
+        "power_kw": 7,
+        "current": "AC",
+        "quantity": 1,
+        "price_kwh_cop": 1600
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:210",
+    "name": "Mubon Éxito Occidente (8 am - 9 pm)",
+    "address": "Transversal 120, Engativá, Bogotá",
+    "lat": 4.72076535051576,
+    "lon": -74.12316254102244,
+    "network": "Mubon",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-11-28T08:41:26Z",
+    "min_price_kwh_cop": 1900,
+    "max_price_kwh_cop": 1900,
+    "power_kw": 7,
+    "connectors": [
+      {
+        "type": "TIPO 2",
+        "level": 1,
+        "power_kw": 7,
+        "current": "AC",
+        "quantity": 2,
+        "price_kwh_cop": 1900
+      },
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 7,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 1900
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:211",
+    "name": "VALGARO Centro Comercial Andes Center",
+    "address": "Carrera 35 # 53-07, Cabecera del Llano, Bucaramanga",
+    "lat": 7.111842469384234,
+    "lon": -73.10879447811254,
+    "network": "VALGARO",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-11-28T08:34:36Z",
+    "min_price_kwh_cop": 1300,
+    "max_price_kwh_cop": 1300,
+    "power_kw": 7,
+    "connectors": [
+      {
+        "type": "TIPO 2",
+        "level": 1,
+        "power_kw": 7,
+        "current": "AC",
+        "quantity": 4,
+        "price_kwh_cop": 1300
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:212",
+    "name": "Primax Estación de Servicio Chiquinquirá ($20.000 por hora)",
+    "address": "Avenida Carrera 9 con calle 8, Chiquinquirá",
+    "lat": 5.61203466307537,
+    "lon": -73.82144266901314,
+    "network": null,
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-11-29T08:51:03Z",
+    "power_kw": 7,
+    "connectors": [
+      {
+        "type": "TIPO 1",
+        "level": 1,
+        "power_kw": 7,
+        "current": "AC",
+        "quantity": 2
+      }
+    ],
+    "provider": "WATTGO EV",
+    "price_per_hour_cop": 20000
+  },
+  {
+    "id": "manual:213",
+    "name": "Condor Multiplaza Riobamba",
+    "address": "Avenida José A. Lizarzaburu, Riobamba",
+    "lat": -1.6568917,
+    "lon": -78.663894,
+    "network": "Condor",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-10T15:01:21Z",
+    "min_price_kwh_cop": 1500,
+    "max_price_kwh_cop": 1500,
+    "power_kw": 30,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 30,
+        "current": "DC",
+        "quantity": 2,
+        "price_kwh_cop": 1500
+      }
+    ],
+    "provider": "WATTGO EV",
+    "country": "EC"
+  },
+  {
+    "id": "manual:214",
+    "name": "Conectz Awki Lumbisí",
+    "address": "Escalón Lumbisí, Quito",
+    "lat": -0.21083929056231748,
+    "lon": -78.43985059922748,
+    "network": "Conectz",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-10T02:32:38Z",
+    "min_price_kwh_cop": 3000,
+    "max_price_kwh_cop": 3000,
+    "power_kw": 90,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 90,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 3000
+      },
+      {
+        "type": "CCS1",
+        "level": 3,
+        "power_kw": 90,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 3000
+      }
+    ],
+    "provider": "WATTGO EV",
+    "country": "EC"
+  },
+  {
+    "id": "manual:215",
+    "name": "Mubon Hostería El Prado (hasta 10 pm)",
+    "address": "Panamericana Norte y Troncal de la Sierra Km 1, Ibarra",
+    "lat": 0.3647127752678332,
+    "lon": -78.11211237559269,
+    "network": "Mubon",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-10T02:13:07Z",
+    "min_price_kwh_cop": 2000,
+    "max_price_kwh_cop": 2000,
+    "power_kw": 7,
+    "connectors": [
+      {
+        "type": "TIPO 2",
+        "level": 1,
+        "power_kw": 7,
+        "current": "AC",
+        "quantity": 1,
+        "price_kwh_cop": 2000
+      }
+    ],
+    "provider": "WATTGO EV",
+    "country": "EC"
+  },
+  {
+    "id": "manual:216",
+    "name": "EVINKA Tierras Altas Tabacundo",
+    "address": "Panamericana Norte y Pacífico Proaño, Tabacundo",
+    "lat": 0.04544112300709789,
+    "lon": -78.22395443147015,
+    "network": "Evinka",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-09T23:16:19Z",
+    "min_price_kwh_cop": 1750,
+    "max_price_kwh_cop": 1750,
+    "power_kw": 7,
+    "connectors": [
+      {
+        "type": "TIPO 2",
+        "level": 1,
+        "power_kw": 7,
+        "current": "AC",
+        "quantity": 1,
+        "price_kwh_cop": 1750
+      }
+    ],
+    "provider": "WATTGO EV",
+    "country": "EC"
+  },
+  {
+    "id": "manual:217",
+    "name": "Enel X Real Plaza Chiclayo",
+    "address": "Real Plaza Chiclayo, Av. Juan Pablo Vizcardo, Chiclayo (2.º piso del parqueadero)",
+    "lat": -6.779128,
+    "lon": -79.832133,
+    "network": "Enel X",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-15T20:39:25Z",
+    "power_kw": 6,
+    "connectors": [
+      {
+        "type": "TIPO 1",
+        "level": 1,
+        "power_kw": 6,
+        "current": "AC",
+        "quantity": 2
+      }
+    ],
+    "provider": "WATTGO EV",
+    "country": "PE"
   }
 ]
