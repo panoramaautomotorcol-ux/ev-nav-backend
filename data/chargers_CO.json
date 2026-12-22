@@ -5933,27 +5933,41 @@
   },
   {
     "id": "manual:123",
-    "name": "hotel la posada de la ermita",
-    "address": "Carrera 5, La Ermita, Mariquita",
-    "lat": 	5.2018251,
+    "name": "EVectric Hotel Posada La Ermita",
+    "address": "Cra. 5 #2-68, Mariquita, Tolima",
+    "lat": 5.2018251,
     "lon": -74.8961351,
-    "network": null,
-    "status": "Unknown",
+    "network": "EVectric",
+    "status": "Operational",
     "is_operational": true,
-    "last_updated": "2025-03-31T05:14:00Z",
-
-    "min_price_kwh_cop": 2500,
-    "max_price_kwh_cop": 2500,
-    
-    "power_kw": 50,
+    "last_updated": "2026-12-03T07:56:38Z",
+    "min_price_kwh_cop": 3000,
+    "max_price_kwh_cop": 3000,
+    "power_kw": 7,
     "connectors": [
       {
-        "type": "CCS2",
-        "level": 3,
-        "power_kw": 50,
-        "current": "DC",
+        "type": "TIPO 2",
+        "level": 1,
+        "power_kw": 7,
+        "current": "AC",
         "quantity": 1,
-        "price_kwh_cop": 2500
+        "price_kwh_cop": 3000
+      },
+      {
+        "type": "TIPO 1",
+        "level": 1,
+        "power_kw": 7,
+        "current": "AC",
+        "quantity": 1,
+        "price_kwh_cop": 3000
+      },
+      {
+        "type": "GBT",
+        "level": 1,
+        "power_kw": 7,
+        "current": "AC",
+        "quantity": 1,
+        "price_kwh_cop": 3000
       }
     ],
     "provider": "WATTGO EV"
@@ -8470,32 +8484,6 @@
     "country": "EC"
   },
   {
-    "id": "manual:215",
-    "name": "Mubon Hostería El Prado (hasta 10 pm)",
-    "address": "Panamericana Norte y Troncal de la Sierra Km 1, Ibarra",
-    "lat": 0.3647127752678332,
-    "lon": -78.11211237559269,
-    "network": "Mubon",
-    "status": "Operational",
-    "is_operational": true,
-    "last_updated": "2026-12-10T02:13:07Z",
-    "min_price_kwh_cop": 2000,
-    "max_price_kwh_cop": 2000,
-    "power_kw": 7,
-    "connectors": [
-      {
-        "type": "TIPO 2",
-        "level": 1,
-        "power_kw": 7,
-        "current": "AC",
-        "quantity": 1,
-        "price_kwh_cop": 2000
-      }
-    ],
-    "provider": "WATTGO EV",
-    "country": "EC"
-  },
-  {
     "id": "manual:216",
     "name": "EVINKA Tierras Altas Tabacundo",
     "address": "Panamericana Norte y Pacífico Proaño, Tabacundo",
@@ -8539,6 +8527,29 @@
         "power_kw": 6,
         "current": "AC",
         "quantity": 2
+      }
+    ],
+    "provider": "WATTGO EV",
+    "country": "PE"
+  },
+  {
+    "id": "manual:218",
+    "name": "Hotel Casa Andina Piura (solo huéspedes)",
+    "address": "Avenida Fortunato Chirichigno, Piura",
+    "lat": -5.1805839,
+    "lon": -80.6304245,
+    "network": "Casa Andina",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-14T20:49:02Z",
+    "power_kw": 6,
+    "connectors": [
+      {
+        "type": "TIPO 2",
+        "level": 1,
+        "power_kw": 6,
+        "current": "AC",
+        "quantity": 1
       }
     ],
     "provider": "WATTGO EV",
