@@ -6620,15 +6620,15 @@
     "network": "Biomax",
     "status": "Operational",
     "is_operational": true,
-    "last_updated": "2026-11-05T20:50:02Z",
+    "last_updated": "2026-12-27T13:22:52Z",
     "min_price_kwh_cop": 2200,
     "max_price_kwh_cop": 2200,
-    "power_kw": 100.0,
+    "power_kw": 50,
     "connectors": [
       {
         "type": "CCS2",
         "level": 3,
-        "power_kw": 100.0,
+        "power_kw": 50,
         "current": "DC",
         "quantity": 1,
         "price_kwh_cop": 2200
@@ -6636,7 +6636,7 @@
       {
         "type": "CCS1",
         "level": 3,
-        "power_kw": 100.0,
+        "power_kw": 50,
         "current": "DC",
         "quantity": 1,
         "price_kwh_cop": 2200
