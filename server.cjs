@@ -3587,6 +3587,21 @@ app.get('/route', async (req, res) => {
       });
     }
 
+    // 🌎 Cobertura: Colombia, Ecuador y Perú (caja con margen). Evita gastar Google/HERE
+    // en rutas imposibles (ej. GPS en Florida -> Bucaramanga = ZERO_RESULTS).
+    const enCobertura = (s) => {
+      const [la, lo] = String(s).split(',').map(Number);
+      return Number.isFinite(la) && Number.isFinite(lo) && la >= -19 && la <= 13.5 && lo >= -82.5 && lo <= -66;
+    };
+    const fueraPts = [origin, destination, ...(waypoints ? waypoints.split('|') : [])].filter(p => !enCobertura(p));
+    if (fueraPts.length) {
+      console.log('[ROUTE] 🌎 Fuera de cobertura, no se consulta Google/HERE:', fueraPts.join(' | '));
+      return res.status(422).json({
+        error: 'OutOfCoverage',
+        detail: 'El origen o destino está fuera de la cobertura de WATTGO EV (Colombia, Ecuador y Perú).',
+      });
+    }
+
     // Verificar caché
     const cached = getCachedRoute(origin, destination, waypoints, vehicleId + (req.query.recalc === '1' ? '__recalc' : ''), cachePax, waypointsStrict);
     if (cached) {
