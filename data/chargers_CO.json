@@ -6168,26 +6168,32 @@
   },
   {
     "id": "manual:130",
-    "name": "Mubon Palermo Imagen",
+    "name": "Mubon Palermo Imagen (24 horas)",
     "address": "avenida Panamericana número 16D 115, pasto",
-    "lat": 	1.2239750659681066,
+    "lat": 1.2239750659681066,
     "lon": -77.28617565435253,
-    "network": null,
+    "network": "Mubon",
     "status": "Operational",
     "is_operational": true,
-    "last_updated": "2025-11-15T24:30:00Z",
-
-    "min_price_kwh_cop": 1900,
-    "max_price_kwh_cop": 1900,
-
-    "power_kw": 7,
+    "last_updated": "2026-12-22T17:02:29Z",
+    "min_price_kwh_cop": 2950,
+    "max_price_kwh_cop": 3500,
+    "power_kw": 120,
     "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 120,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 3500
+      },
       {
         "type": "TIPO 2",
         "level": 1,
         "power_kw": 7,
         "current": "AC",
-        "quantity": 1,
+        "quantity": 2,
         "price_kwh_cop": 2950
       }
     ],
@@ -8581,5 +8587,362 @@
     "provider": "WATTGO EV",
     "idle_fee_cop_min": 1500,
     "idle_grace_min": 10
+  },
+  {
+    "id": "manual:220",
+    "name": "EVX Centro Comercial Parque La Colina",
+    "address": "Carrera 56, Cantalejo, Suba, Bogotá",
+    "lat": 4.73275311652408,
+    "lon": -74.06646831768529,
+    "network": "EVX",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-29T17:59:36Z",
+    "min_price_kwh_cop": 1800,
+    "max_price_kwh_cop": 1800,
+    "power_kw": 60,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 60,
+        "current": "DC",
+        "quantity": 2,
+        "price_kwh_cop": 1800
+      },
+      {
+        "type": "GBT",
+        "level": 3,
+        "power_kw": 60,
+        "current": "DC",
+        "quantity": 2,
+        "price_kwh_cop": 1800
+      },
+      {
+        "type": "CCS1",
+        "level": 3,
+        "power_kw": 60,
+        "current": "DC",
+        "quantity": 2,
+        "price_kwh_cop": 1800
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:221",
+    "name": "EVINKA Centro Comercial Unicentro Girardot (horario del centro comercial)",
+    "address": "Carrera 7a #33-77, Girardot, Cundinamarca",
+    "lat": 4.3104634968023205,
+    "lon": -74.80193149664612,
+    "network": "Evinka",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-30T15:19:41Z",
+    "min_price_kwh_cop": 1800,
+    "max_price_kwh_cop": 1800,
+    "power_kw": 50,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 50,
+        "current": "DC",
+        "quantity": 4,
+        "price_kwh_cop": 1800
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:222",
+    "name": "Ecolinera Avenida Centenario Armenia",
+    "address": "Carrera 6 #7-30, Avenida Centenario, Armenia",
+    "lat": 4.5367901,
+    "lon": -75.6630028,
+    "network": "Ecolinera",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-28T11:56:32Z",
+    "min_price_kwh_cop": 1750,
+    "max_price_kwh_cop": 1750,
+    "contact_url": "https://wa.me/573166666222?text=Hola,%20quiero%20cargar%20en%20Ecolinera",
+    "contact_label": "Escribir por WhatsApp",
+    "power_kw": 250,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 250,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 1750
+      },
+      {
+        "type": "GBT",
+        "level": 3,
+        "power_kw": 250,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 1750
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:223",
+    "name": "EVINKA EDS Primax Los Clubes",
+    "address": "Vía Bogotá - Tunja, Hato Grande, Sopó",
+    "lat": 4.935550760802799,
+    "lon": -73.98789555481126,
+    "network": "Evinka",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-27T13:20:37Z",
+    "min_price_kwh_cop": 2200,
+    "max_price_kwh_cop": 2200,
+    "power_kw": 20,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 20,
+        "current": "DC",
+        "quantity": 2,
+        "price_kwh_cop": 2200
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:224",
+    "name": "Terpel Voltex Río Frío Zona Refrescante",
+    "address": "Terpel Río Frío, Carrera 24, Floridablanca",
+    "lat": 7.064153655852909,
+    "lon": -73.1021609207394,
+    "network": "Terpel",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-26T16:35:52Z",
+    "min_price_kwh_cop": 1700,
+    "max_price_kwh_cop": 1700,
+    "power_kw": 70,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 70,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 1700
+      },
+      {
+        "type": "CCS1",
+        "level": 3,
+        "power_kw": 70,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 1700
+      },
+      {
+        "type": "GBT",
+        "level": 3,
+        "power_kw": 70,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 1700
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:225",
+    "name": "Fillup Fundación Santa Fe",
+    "address": "Carrera 7B, Usaquén, Bogotá",
+    "lat": 4.694598419351862,
+    "lon": -74.03385316894729,
+    "network": "Fillup",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-26T10:47:08Z",
+    "min_price_kwh_cop": 2200,
+    "max_price_kwh_cop": 2200,
+    "power_kw": 50,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 50,
+        "current": "DC",
+        "quantity": 2,
+        "price_kwh_cop": 2200
+      },
+      {
+        "type": "CCS1",
+        "level": 3,
+        "power_kw": 50,
+        "current": "DC",
+        "quantity": 2,
+        "price_kwh_cop": 2200
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:226",
+    "name": "Cargador Puente Nacional (operación manual)",
+    "address": "Km 6 vía Puente Nacional - Saboyá",
+    "lat": 5.847644135418682,
+    "lon": -73.68879541822498,
+    "network": null,
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-25T14:37:34Z",
+    "min_price_kwh_cop": 1600,
+    "max_price_kwh_cop": 1600,
+    "power_kw": 60,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 60,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 1600
+      },
+      {
+        "type": "GBT",
+        "level": 3,
+        "power_kw": 60,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 1600
+      },
+      {
+        "type": "CCS1",
+        "level": 3,
+        "power_kw": 60,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 1600
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:227",
+    "name": "Hotel La Ensenada Necoclí",
+    "address": "Carrera 49, Necoclí, Urabá",
+    "lat": 8.4224301,
+    "lon": -76.7857942,
+    "network": "hotel",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-25T09:17:57Z",
+    "min_price_kwh_cop": 2000,
+    "max_price_kwh_cop": 2000,
+    "power_kw": 7,
+    "connectors": [
+      {
+        "type": "TIPO 2",
+        "level": 1,
+        "power_kw": 7,
+        "current": "AC",
+        "quantity": 1,
+        "price_kwh_cop": 2000
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:228",
+    "name": "Ergenia McDonald’s Ciudad Salitre",
+    "address": "Calle 24B, Ciudad Salitre, Bogotá",
+    "lat": 4.653004382668435,
+    "lon": -74.10824572825311,
+    "network": "Ergenia",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-23T00:14:24Z",
+    "min_price_kwh_cop": 2400,
+    "max_price_kwh_cop": 2400,
+    "power_kw": 60,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 60,
+        "current": "DC",
+        "quantity": 2,
+        "price_kwh_cop": 2400
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:229",
+    "name": "Primax EDS San Pablo Lebrija",
+    "address": "EDS San Pablo, Lebrija, Santander",
+    "lat": 7.103755370995097,
+    "lon": -73.19391945225163,
+    "network": "Primax",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-24T23:25:55Z",
+    "min_price_kwh_cop": 1500,
+    "max_price_kwh_cop": 1500,
+    "power_kw": 240,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 240,
+        "current": "DC",
+        "quantity": 2,
+        "price_kwh_cop": 1500
+      },
+      {
+        "type": "CCS1",
+        "level": 3,
+        "power_kw": 240,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 1500
+      },
+      {
+        "type": "GBT",
+        "level": 3,
+        "power_kw": 240,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 1500
+      }
+    ],
+    "provider": "WATTGO EV"
+  },
+  {
+    "id": "manual:230",
+    "name": "EVINKA Estación La Playa Tuta",
+    "address": "La Playa, Vía Tunja - Paipa, Tuta",
+    "lat": 5.691899705862032,
+    "lon": -73.25105314571043,
+    "network": "Evinka",
+    "status": "Operational",
+    "is_operational": true,
+    "last_updated": "2026-12-22T15:45:12Z",
+    "min_price_kwh_cop": 2000,
+    "max_price_kwh_cop": 2000,
+    "power_kw": 15,
+    "connectors": [
+      {
+        "type": "CCS2",
+        "level": 3,
+        "power_kw": 15,
+        "current": "DC",
+        "quantity": 1,
+        "price_kwh_cop": 2000
+      }
+    ],
+    "provider": "WATTGO EV"
   }
 ]
